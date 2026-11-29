@@ -1,52 +1,45 @@
 # Ulanzi Control Center
 
-**A custom Windows gaming and streaming dashboard for the Ulanzi TC001 pixel display.**
+A Windows gaming and streaming dashboard for the **Ulanzi TC001** pixel display. The Control Center and its custom Stream Deck plugin work with AWTRIX 3 to show stream activity, game statistics, and system readings on the pixel display.
 
-![Platform](https://img.shields.io/badge/Windows-11-0078D4) ![Version](https://img.shields.io/badge/Project-7.6.6-7950c7) ![Stream Deck](https://img.shields.io/badge/Stream%20Deck-1.5-7950c7) ![Availability](https://img.shields.io/badge/Availability-Showcase%20only-gray)
-
-## Overview
-
-A simple Twitch follower display evolved into a personalized, automated gaming and streaming companion. A Windows background process, desktop control center and custom Stream Deck plugin work together with an AWTRIX-powered Ulanzi TC001.
+![Ulanzi Control Center dashboard with a live pixel display preview](assets/dashboard.png)
 
 ## Features
 
-| Integration | Capabilities |
+- **Display controls** — Preview the pixel display, adjust brightness, and customize notification colors, icons, and durations.
+- **Activity modes** — Switch automatically or manually between Desktop, Gaming, Streaming, and Gaming + Streaming. Quiet mode is available on demand.
+- **Twitch and Discord** — Follow stream status, viewer counts, and Twitch events, plus Discord voice channel and microphone activity.
+- **Gaming and Steam** — Detect games automatically, show custom game icons and live FPS, and track Steam downloads and achievements.
+- **Hardware and Spotify** — Monitor CPU and GPU temperatures, RAM usage, and TCP latency. Display the current Spotify track, artist, and playback progress.
+- **Stream Deck** — Control the display through 15 actions with animated status feedback.
+- **Windows integration** — Start in the background and turn the pixel display on or off with the PC.
+
+## Screenshots
+
+| Twitch | Hardware |
+| :---: | :---: |
+| ![Twitch integration and notification settings](assets/twitch.png) | ![Hardware monitoring and warning settings](assets/hardware.png) |
+| **Gaming** | **Stream Deck controls** |
+| ![Game detection and icon settings](assets/gaming.png) | ![Stream Deck plugin controls](assets/streamdeck-control.png) |
+
+### Stream Deck icons
+
+![Custom Stream Deck action icons](assets/streamdeck-icons.png)
+
+## Project documentation
+
+- [Features](FEATURES.md)
+- [Architecture](ARCHITECTURE.md)
+- [Changelog](CHANGELOG.md)
+
+## Project status
+
+This repository is a **public showcase only** for a **closed-source personal project**. **No software downloads are available.**
+
+| Component | Version |
 | --- | --- |
-| Twitch | Followers, live status, viewers, stream duration and event notifications |
-| Discord | Voice channel activity, participant counts, join/leave and microphone status |
-| Spotify | Track, artist and playback progress |
-| Gaming | Automatic game detection, custom icons and live FPS |
-| Steam | Download speed, completion notifications and achievement integration |
-| Hardware | CPU/GPU temperatures, RAM, TCP latency and configurable warnings |
-| Stream Deck | 15 custom actions with animated status feedback |
-| Windows | Hidden background startup and automatic display power control |
+| Stable project version | 7.6.6 |
+| Control Center UI | 7.6.4 |
+| Stream Deck Plugin | 1.5 |
 
-## Intelligent modes
-
-Desktop, Gaming, Streaming and Gaming + Streaming modes adapt the display to the current activity. Manual overrides and quiet mode are also available.
-
-## Control Center
-
-Dark-themed Windows interface with a live pixel-display preview, brightness control, hardware readings, integration status, game management and configurable notification colors, icons, durations and mode restrictions.
-
-## Stream Deck
-
-15 actions provide direct control, live FPS, brightness feedback, pulsing active modes and progress indicators for temporary displays.
-
-## Reliability
-
-The personal installation has been tested for automatic display power-on/off with the PC, silent background operation and switching between Wi-Fi and an optional wired 5G connection without interrupting display updates. Some rare Twitch events, achievement notifications and hardware warnings remain subject to longer-term testing.
-
-The desktop interface is version 7.6.4; the overall installation includes stability fixes through 7.6.6. Stream Deck plugin version: 1.5.
-
-## Availability
-
-**Public showcase only.** Application source code, installers, binaries, credentials and private configuration are not distributed here.
-
-## Credits
-
-Project concept, requirements and practical testing: **Jerinator2000**. Implementation and troubleshooting were AI-assisted.
-
-Built using [AWTRIX 3](https://github.com/Blueforcer/awtrix3), [Libre Hardware Monitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor), [PresentMon](https://github.com/GameTechDev/PresentMon), Python, Qt/PySide6, Windows media APIs and the Stream Deck SDK.
-
-Independent hobby project; not affiliated with or endorsed by the platform or hardware providers.
+**Project creator** — Jerinator2000 led the concept, requirements, and hands-on testing. Development and troubleshooting were AI-assisted.
